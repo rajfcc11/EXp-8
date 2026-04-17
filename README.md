@@ -316,10 +316,10 @@ https://scamguard-api-y88x.vercel.app
 
 # Author
 
-**Saloni Gupta**
+**Raj Kumar**
 
 GitHub:  
-https://github.com/SaloniGupta6
+https://github.com/RajKumar8
 
 ---
 
